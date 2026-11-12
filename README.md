@@ -212,7 +212,7 @@ Enterprise healthcare platform featuring:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shivamrd&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=shivamsharma1718&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
 
 </div>
 
@@ -222,7 +222,7 @@ Enterprise healthcare platform featuring:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamrd&theme=react-dark&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamsharma1718&theme=react-dark&hide_border=true"/>
 
 </div>
 
