@@ -270,7 +270,7 @@ enterprise systems and software architecture.
 <img src="https://cdn.simpleicons.org/hackerrank" width="48"/>
 </a>
 
-<a href="https://github.com/shivamrd">
+<a href="https://github.com/shivamsharma1718">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
@@ -307,7 +307,7 @@ while (careerGrowth) {
 > Enable the Platane/snk GitHub Action and then use:
 
 ```html
-<img src="https://raw.githubusercontent.com/shivamrd/shivamrd/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/shivamsharma1718/shivamsharma1718/output/github-contribution-grid-snake-dark.svg" />
 ```
 
 ---
